@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/hmlflavio/RI6/issues"
   },
-  "homepage": "https://github.com/hmlflavio/RI6#readme"
+  "homepage": "https://github.com/hmlflavio/RI6#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.2"
+  }
 }
